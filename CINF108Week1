@@ -1,0 +1,32 @@
+def print_grading_rules():
+    print("CINF108 Grading Rules ")
+    print("This course is A-E graded and the grades are determined based on graded assignments")
+    print("A new graded assignment will be issued every week on Brightspace. Refer to grading criteria below")
+    print("1. Weekly assignments count for 80% of the final grade.")
+    print("2. Midterm and Final Project count for 20% of the final grade.")
+    print("3. Grading Scale (out of 100 points):")
+    print("   A: 100-94 | A-: 93-89 | B+: 88-85 | B: 84-82 | B-: 81-79")
+    print("   C+: 78-76 | C: 75-73 | C-: 72-70 | D+: 69-67 | D: 66-64")
+    print("   D-: 63-60 | E: 59-0")
+    print()
+
+
+def print_assignment_rules():
+    print("Assignment Submission Rules")
+    print("1. All assignments must be submitted on time.")
+    print("  If the deadline is 11:59PM, a timestamp of 11:59:01 is late.")
+    print("  Late work = 0 points.")
+    print("2. Quality matters. Code must run successfully or points will be deducted.")
+    print("3. Content must comply with all requirements listed in the assignment .")
+    print("4. Code repositories must be publicly accessible (e.g., GitHub).")
+    print("5. Some assignments may require screenshot submissions.")
+    print("6. All grades are individual.")
+    print("7. Missed exams/assignments: No make-ups, unless for religious observance or")
+    print("   documented medical absence (doctor’s note required).")
+    print("8. No extra credit is available/planned for this course.")
+    print()
+
+
+if __name__ == "__main__":
+    print_grading_rules()
+    print_assignment_rules()
